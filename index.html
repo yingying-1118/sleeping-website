@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>醒一醒｜快速提神指南</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="brand-row">
+          <span class="panda-mark" aria-hidden="true">●ᴥ●</span>
+          <p class="brand-name">熊貓醒腦</p>
+        </div>
+        <p class="eyebrow">給睡不飽的你，一點熊貓能量</p>
+        <h1>醒腦，<em>真的很行</em></h1>
+        <p class="intro">睡不夠的日子，給自己一個短暫而有效的重開機。選擇你現在最需要的方式。</p>
+        <div class="hero-buttons">
+          <a class="hero-button sleep-button" href="#sleep-section">☾ 輔助睡眠</a>
+          <a class="hero-button wake-button" href="#wake-section">☀ 提振精神</a>
+        </div>
+      </div>
+      <div class="hero-image-panel">
+        <img class="hero-panda" src="panda-hero.png" alt="一隻正在休息的熊貓">
+        <span class="hero-leaf leaf-one">✦</span>
+        <span class="hero-leaf leaf-two">✦</span>
+      </div>
+    </section>
+
+    <section class="choices" id="wake-section" aria-labelledby="choice-title">
+      <div class="section-heading">
+        <p>01 / 快速選擇</p>
+        <h2 id="choice-title">你現在在哪裡？</h2>
+      </div>
+      <div class="choice-grid">
+        <button class="place-card active" data-place="desk"><span>⌨</span>正在工作／讀書</button>
+        <button class="place-card" data-place="home"><span>⌂</span>在家，還能休息</button>
+        <button class="place-card" data-place="drive"><span>◉</span>準備開車或騎車</button>
+      </div>
+    </section>
+
+    <section class="reset-card" aria-live="polite">
+      <div class="card-top">
+        <p>你的 5 分鐘提神組合</p>
+        <span class="sun">☀</span>
+      </div>
+      <h2 id="plan-title">桌邊醒腦計畫</h2>
+      <p id="plan-text">不用離開座位太久，先讓身體和注意力一起醒來。</p>
+      <ol id="plan-list">
+        <li><b>喝一杯水</b><span>200–300 ml</span></li>
+        <li><b>站起來走動</b><span>2 分鐘</span></li>
+        <li><b>看向遠處</b><span>20 秒 × 3 次</span></li>
+      </ol>
+      <button class="start-button" id="start-button">開始 5 分鐘計時 <span>→</span></button>
+      <div class="timer" id="timer" hidden>
+        <strong id="time-left">05:00</strong>
+        <button id="stop-button" aria-label="停止計時">停止</button>
+      </div>
+    </section>
+
+    <section class="tips" aria-labelledby="tips-title">
+      <div class="section-heading">
+        <p>02 / 小技巧</p>
+        <h2 id="tips-title">立刻讓精神回來一點</h2>
+      </div>
+      <div class="tip-list">
+        <article><span>01</span><div><h3>接觸明亮光線</h3><p>到窗邊、陽台或戶外走走，光線能幫助身體切換到清醒模式。</p></div></article>
+        <article><span>02</span><div><h3>冷水洗臉或洗手</h3><p>短暫的清涼刺激，能讓昏沉感稍微退後一步。</p></div></article>
+        <article><span>03</span><div><h3>咖啡要喝得剛好</h3><p>一小杯就足夠；下午晚些時候少喝，才不會影響今晚睡眠。</p></div></article>
+      </div>
+    </section>
+
+    <section class="sleep-guide" id="sleep-section" aria-labelledby="sleep-title">
+      <div class="section-heading">
+        <p>03 / 準備休息</p>
+        <h2 id="sleep-title">想快點入睡？試試這個順序</h2>
+      </div>
+      <div class="sleep-choice-grid">
+        <button class="sleep-choice active" data-sleep="brain"><span>◌</span>腦中停不下來</button>
+        <button class="sleep-choice" data-sleep="phone"><span>□</span>一直想滑手機</button>
+        <button class="sleep-choice" data-sleep="wake"><span>☼</span>半夜醒來了</button>
+      </div>
+      <div class="sleep-box">
+        <div class="moon" aria-hidden="true">☾</div>
+        <div>
+          <p class="sleep-label" id="sleep-label">腦袋太忙放鬆計畫</p>
+          <p class="sleep-description" id="sleep-description">不用逼自己立刻睡著，先慢慢讓思緒降下來。</p>
+          <ol id="sleep-list"></ol>
+        </div>
+      </div>
+      <p class="sleep-note">若長期難以入睡、白天疲憊影響生活，建議尋求醫師或專業人員的協助。</p>
+    </section>
+
+    <section class="ad-section" aria-labelledby="ad-title">
+      <p class="ad-label">熊貓助眠・自製商品</p>
+      <div class="ad-card">
+        <div class="ad-copy">
+          <p class="ad-kicker">熊貓助眠</p>
+          <h2 id="ad-title">把睡前時光，<br>留給自己。</h2>
+          <p>從抱枕、眼罩到睡前香氛，挑一個適合今晚的溫柔陪伴。</p>
+          <a href="#" class="ad-link">探索熊貓助眠系列 <span>→</span></a>
+        </div>
+        <div class="product-art" aria-hidden="true">
+          <article class="product-item pillow-item">
+            <div class="product-icon"><span></span></div>
+            <b>舒眠抱枕</b>
+            <small>柔軟陪伴</small>
+          </article>
+          <article class="product-item mask-item">
+            <div class="product-icon"><span></span></div>
+            <b>熱敷眼罩</b>
+            <small>睡前放鬆</small>
+          </article>
+          <article class="product-item mist-item">
+            <div class="product-icon"><span></span></div>
+            <b>睡前香氛噴霧</b>
+            <small>輕柔香氣</small>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <aside class="safety" id="safety">
+      <span>!</span>
+      <div><h2>如果你要開車或騎車</h2><p>疲勞時反應力會明顯下降。提神方法不能取代休息；感到睏時，請先停在安全處小睡或改搭其他交通方式。</p></div>
+    </aside>
+  </main>
+  <footer>
+    <p>今晚的目標：比昨天早一點上床。晚安也很重要。<span>✦</span></p>
+    <small>第三小隊 什麼都可以，OK嗎</small>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
